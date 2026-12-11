@@ -29,7 +29,7 @@ export class MenusController {
     }
     return this.service.findAll(shop, maxPriceNumber, pageNumber, limitNumber);
   }
-
+ 
   @Get('search')
   search(@Query('q') q?: string) {
     if (!q || q.trim() === '') throw new BadRequestException('ต้องระบุคำค้น q ใน Query String');
